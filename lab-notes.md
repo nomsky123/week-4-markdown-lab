@@ -21,3 +21,7 @@
 2. Second step
 
 [Visit GitHub](https://github.com)
+
+
+## Iris'es contribution
+- Added my name and a new bulletpoint
